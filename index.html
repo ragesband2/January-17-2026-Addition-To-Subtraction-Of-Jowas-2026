@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addition To Subtraction Of Jowas 2026</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Kalam', cursive;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            color: #e63946;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            margin-bottom: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        h1:hover {
+            transform: scale(1.05);
+            color: #d62828;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            overflow-x: auto;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #f8f9fa;
+            color: #495057;
+            font-weight: 700;
+            position: sticky;
+            top: 0;
+        }
+        
+        tr:hover {
+            background-color: rgba(230, 57, 70, 0.1);
+        }
+        
+        .equation {
+            font-weight: bold;
+            color: #e63946;
+        }
+        
+        .concept {
+            font-weight: bold;
+            color: #457b9d;
+        }
+        
+        .description {
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+        
+        .image-container {
+            width: 80px;
+            height: 80px;
+            overflow: hidden;
+            border-radius: 50%;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 2s ease;
+            filter: saturate(100%) hue-rotate(0deg);
+        }
+        
+        .image-container:hover img {
+            filter: saturate(150%) hue-rotate(30deg);
+            box-shadow: 0 0 20px 5px rgba(230, 57, 70, 0.7);
+            transform: scale(1.1);
+        }
+        
+        .clickable {
+            cursor: pointer;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .clickable:after {
+            content: "🔊";
+            position: absolute;
+            right: -20px;
+            top: 0;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .clickable:hover:after {
+            opacity: 1;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+        
+        .pagination {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        
+        .pagination button {
+            background-color: #457b9d;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            margin: 0 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .pagination button:hover {
+            background-color: #1d3557;
+            transform: translateY(-2px);
+        }
+        
+        .pagination button.active {
+            background-color: #e63946;
+        }
+        
+        .voice-controls {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .voice-controls button {
+            display: block;
+            width: 100%;
+            margin: 5px 0;
+            padding: 8px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .male-voice {
+            background-color: #457b9d;
+            color: white;
+        }
+        
+        .female-voice {
+            background-color: #e63946;
+            color: white;
+        }
+        
+        .voice-controls button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Addition To Subtraction Of Jowas 2026</h1>
+        <p>Ang kompletong gabay sa pag-unawa sa mga relasyon at breakups sa modernong panahon</p>
+    </header>
+    
+    <div class="container">
+        <table id="jowasTable">
+            <thead>
+                <tr>
+                    <th>Bilang</th>
+                    <th>Ekwasyon</th>
+                    <th>Konsepto</th>
+                    <th>Deskripsyon</th>
+                    <th>Larawan</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+                <!-- Table content will be generated by JavaScript -->
+            </tbody>
+        </table>
+        
+        <div class="pagination" id="pagination">
+            <!-- Pagination buttons will be generated by JavaScript -->
+        </div>
+    </div>
+    
+    <div class="voice-controls">
+        <button class="male-voice" id="maleVoiceBtn">Lalaking Boses</button>
+        <button class="female-voice" id="femaleVoiceBtn">Babaeng Boses</button>
+    </div>
+    
+    <footer>
+        <p>© 2026 Addition To Subtraction Of Jowas. Lahat ng karapatan ay nakalaan.</p>
+    </footer>
+    
+    <script>
+        // Data for the table
+        const jowasData = [
+            {
+                equation: "1 - 1 = 0",
+                concept: "Single Katangahan",
+                description: "1 is to 1 ex sa monogamy.",
+                image: "https://picsum.photos/seed/single1/80/80.jpg"
+            },
+            {
+                equation: "1 - 2 = 1",
+                concept: "Single ka nanaman",
+                description: "Ginawang tanga kakamove on lang sa break up ng monogamy pero may third party na dapat ang 2 exes ko sa bigamy.",
+                image: "https://picsum.photos/seed/single2/80/80.jpg"
+            },
+            {
+                equation: "1 - 3 = 2",
+                concept: "Bigamy",
+                description: "yung mga loyal na third party kahit may 1 naiwan atlis may 2 nagstay yun ang bigamy.",
+                image: "https://picsum.photos/seed/bigamy/80/80.jpg"
+            },
+            {
+                equation: "1 - 4 = 3",
+                concept: "Love Triangle",
+                description: "isang ex lang maiwan pumasok ka na sa isang love triangle na 3 commitment sa sila lang na may gusto sayo walang iba.",
+                image: "https://picsum.photos/seed/triangle/80/80.jpg"
+            },
+            {
+                equation: "1 - 5 = 4",
+                concept: "Quadrilateral o Square",
+                description: "edi quadrilateral o square 4 nagkakagusto sayo pero loyal isa lang yung ex.",
+                image: "https://picsum.photos/seed/quadrilateral/80/80.jpg"
+            },
+            {
+                equation: "1 - 6 = 5",
+                concept: "Pentagon",
+                description: "pentagon loyal sa lima pero isa lang ex.",
+                image: "https://picsum.photos/seed/pentagon/80/80.jpg"
+            },
+            {
+                equation: "1 - 7 = 6",
+                concept: "Hexagon",
+                description: "hexagon pero isa may third party doble trust sa party.",
+                image: "https://picsum.photos/seed/hexagon/80/80.jpg"
+            },
+            {
+                equation: "1 - 8 = 7",
+                concept: "Heptagon",
+                description: "heptagon lahat imbitado sa party kapag isa naiwan sya tanga hindi sila.",
+                image: "https://picsum.photos/seed/heptagon/80/80.jpg"
+            },
+            {
+                equation: "1 - 9 = 8",
+                concept: "Octagon",
+                description: "octagon 4 x 2 the more the merrier isa naiwan bahala si ex kasal sa kabit nyang mangkukulam sa ere.",
+                image: "https://picsum.photos/seed/octagon/80/80.jpg"
+            },
+            {
+                equation: "1 - 10 = 9",
+                concept: "Nonagon",
+                description: "ang lakas ng tama parang 9 years nakamove on sa 1 year ex hindi mo kailangan ng kasal lahat nag-stay para walang lokohan kapag isa naiwan lahat may iba pang cards, slots sa casino lottery.",
+                image: "https://picsum.photos/seed/nonagon/80/80.jpg"
+            },
+            {
+                equation: "1 - 11 = 10",
+                concept: "Decagon",
+                description: "o ngayon sa bagong taon bagong ex ilan na jowa mo in 10 years edi 3,650 na jowa mo nyan kasi nga 10 jowa sa 10 taon 10 libong commitments e.",
+                image: "https://picsum.photos/seed/decagon/80/80.jpg"
+            },
+            {
+                equation: "1 - 12 = 11",
+                concept: "Undecagon",
+                description: "masanay ka na mangalahati at mangalunya diba gusto mo maraming jowa magiging kaibigan mo kasi para kapag walang boyfriend mas safe green flag hindi pinagkalat pero kapag si ex naging sila ni third party sasabihin ni third party ex mo ba ito bakit diba ikaw nakipagbreak kayo nanaman ang tanga mo diba kaya move on utak edi marami masaya.",
+                image: "https://picsum.photos/seed/undecagon/80/80.jpg"
+            },
+            {
+                equation: "1 - 13 = 12",
+                concept: "Dodecagon",
+                description: "ang pinakahuling polygon ng circle to 1 is to 1 kung hindi para sayo yun marami kang magugustuhan pero ang puso ng mga babae sila magdedesisyon kung open sila sa maraming karelasyon o polygamy much better pero kung 1 is to 1 nasira ang trust mahirap ibalik sa ere may third party na dapat kaagad yan sa una pa lang.",
+                image: "https://picsum.photos/seed/dodecagon/80/80.jpg"
+            }
+        ];
+        
+        // Generate additional data from 14 to 100
+        const polygonNames = [
+            "Tridecagon", "Tetradecagon", "Pentadecagon", "Hexadecagon", "Heptadecagon", 
+            "Octadecagon", "Nonadecagon", "Icosagon", "Icosikaihenagon", "Icosikaidigon",
+            "Icosikaitrigon", "Icosikaitetragon", "Icosikaipentagon", "Icosikaihexagon", 
+            "Icosikaiheptagon", "Icosikaioctagon", "Icosikaienneagon", "Triacontagon",
+            "Triacontakaihenagon", "Triacontakaidigon", "Triacontakaitrigon", "Triacontakaitetragon",
+            "Triacontakaipentagon", "Triacontakaihexagon", "Triacontakaiheptagon", "Triacontakaioctagon",
+            "Triacontakaienneagon", "Tetracontagon", "Tetracontakaihenagon", "Tetracontakaidigon",
+            "Tetracontakaitrigon", "Tetracontakaitetragon", "Tetracontakaipentagon", "Tetracontakaihexagon",
+            "Tetracontakaiheptagon", "Tetracontakaioctagon", "Tetracontakaienneagon", "Pentacontagon",
+            "Pentacontakaihenagon", "Pentacontakaidigon", "Pentacontakaitrigon", "Pentacontakaitetragon",
+            "Pentacontakaipentagon", "Pentacontakaihexagon", "Pentacontakaiheptagon", "Pentacontakaioctagon",
+            "Pentacontakaienneagon", "Hexacontagon", "Hexacontakaihenagon", "Hexacontakaidigon",
+            "Hexacontakaitrigon", "Hexacontakaitetragon", "Hexacontakaipentagon", "Hexacontakaihexagon",
+            "Hexacontakaiheptagon", "Hexacontakaioctagon", "Hexacontakaienneagon", "Heptacontagon",
+            "Heptacontakaihenagon", "Heptacontakaidigon", "Heptacontakaitrigon", "Heptacontakaitetragon",
+            "Heptacontakaipentagon", "Heptacontakaihexagon", "Heptacontakaiheptagon", "Heptacontakaioctagon",
+            "Heptacontakaienneagon", "Octacontagon", "Octacontakaihenagon", "Octacontakaidigon",
+            "Octacontakaitrigon", "Octacontakaitetragon", "Octacontakaipentagon", "Octacontakaihexagon",
+            "Octacontakaiheptagon", "Octacontakaioctagon", "Octacontakaienneagon", "Enneacontagon",
+            "Enneacontakaihenagon", "Enneacontakaidigon", "Enneacontakaitrigon", "Enneacontakaitetragon",
+            "Enneacontakaipentagon", "Enneacontakaihexagon", "Enneacontakaiheptagon", "Enneacontakaioctagon",
+            "Enneacontakaienneagon", "Hectagon"
+        ];
+        
+        const descriptions = [
+            "Mas lumalakas ang hatak ng puso mo parang magnet sa refrigerator. Kung dati 12 lang, ngayon 13 na pero parang 26 ang nararamdaman mo.",
+            "Parang lotto na mas malaki ang premyo kapag mas marami ang numero. Sa 14 na jowa, mas malaki ang chance na manalo ka sa puso ng isa.",
+            "Sa 15 jowa, parang chess na kailangan mong mag-stratehiya kung sino ang i-move at sino ang i-sacrifice para sa checkmate.",
+            "Sa 16, parang sweet sixteen ka ulit pero sa halip na regalo, nakuha mo ang puso ng 16 na tao.",
+            "Sa 17, parang edad kung saan nagiging mature ka na sa pag-handle ng maraming relasyon nang sabay.",
+            "Sa 18, legal age na para sa lahat ng bagay, including pag-ibig sa 18 na tao nang sabay.",
+            "Sa 19, parang one more bago 20. Isang huling bilog sa relasyon bago ka mag-decade.",
+            "Sa 20, perfect vision na para sa pagtingin sa 20 na jowa mo nang sabay.",
+            "Sa 21, parang blackjack na tinitingnan mo kung aabot ka ng 21 o sasabog na puso mo sa sobrang pag-ibig.",
+            "Sa 22, parang twins ang dalawa sa puso mo pero may 20 pang iba na naghintay sa kanila.",
+            "Sa 23, prime number na parang puso mo na hindi nahahati sa kahit sino sa 23 na jowa mo.",
+            "Sa 24, parang oras sa araw na bawat oras may kaibigan kang pwedeng sabihan ng problema sa pag-ibig.",
+            "Sa 25, silver anniversary na sa pagiging playboy/playgirl ng buhay mo.",
+            "Sa 26, parang alphabet na Z na huli na pero sa puso mo, 26 ang nagsisimula.",
+            "Sa 27, parang edad kung saan naiintindihan mo na kung bakit kailangan ng maraming jowa para sa survival.",
+            "Sa 28, parang days sa February na minsan 29 pero sa puso mo, 28 araw sa bawat jowa.",
+            "Sa 29, parang leap year na may extra day para sa 29 na jowa mo.",
+            "Sa 30, dirty thirty na pero sa halip na kalikasan, marumi na ang puso mo sa sobrang pag-ibig.",
+            "Sa 31, parang days sa month na minsan 30 pero sa puso mo, 31 araw sa bawat jowa.",
+            "Sa 32, parang ice age na naging cold na ang puso mo sa sobrang dami ng jowa.",
+            "Sa 33, parang edad ni Kristo na nagbibigay ng buhay sa 33 na jowa mo.",
+            "Sa 34, parang basketball score na tinitingnan mo kung panalo ka sa laro ng pag-ibig.",
+            "Sa 35, parang retirement age na sa halip na pahinga, mas marami pang jowa ang kukunin.",
+            "Sa 36, parang square ng 6 na perfect ang geometry ng 36 na jowa mo.",
+            "Sa 37, prime number na parang puso mo na mas nagiging selective sa 37 na jowa.",
+            "Sa 38, parang edad kung saan naiintindihan mo na kung bakit kailangan ng space sa bawat jowa.",
+            "Sa 39, parang one more bago 40. Isang huling bilog sa relasyon bago ka mag-40.",
+            "Sa 40, fabulous age na mas nagiging choosy ka sa 40 na jowa mo.",
+            "Sa 41, parang answer sa lahat ng tanong sa buhay at sagot ay 41 na jowa.",
+            "Sa 42, parang answer sa lahat ng tanong sa universe at sagot ay 42 na jowa.",
+            "Sa 43, prime number na parang puso mo na mas nagiging mysterious sa 43 na jowa.",
+            "Sa 44, parang double 22 na mas doble ang saya sa 44 na jowa.",
+            "Sa 45, parang midlife crisis na sa halip na kotse, 45 na jowa ang bili mo.",
+            "Sa 46, parang chromosomes na mas doubled ang genes ng pag-ibig sa 46 na jowa.",
+            "Sa 47, prime number na parang puso mo na mas nagiging loyal sa 47 na jowa.",
+            "Sa 48, parang hours sa araw na bawat oras may kaibigan kang jowa.",
+            "Sa 49, parang square ng 7 na perfect ang geometry ng 49 na jowa mo.",
+            "Sa 50, golden age na mas nagiging golden ang puso mo sa 50 na jowa.",
+            "Sa 51, parang area code ng California na mas nagiging chill ang puso mo sa 51 na jowa.",
+            "Sa 52, parang cards sa deck na bawat card ay isang jowa.",
+            "Sa 53, prime number na parang puso mo na mas nagiging lucky sa 53 na jowa.",
+            "Sa 54, parang double 27 na mas doble ang saya sa 54 na jowa.",
+            "Sa 55, parang speed limit sa highway na sa halip na bilis, 55 na jowa ang bilis ng puso.",
+            "Sa 56, parang double 28 na mas doble ang araw sa bawat jowa.",
+            "Sa 57, parang Heinz varieties na mas marami pang flavor sa 57 na jowa.",
+            "Sa 58, parang age na mas nagiging wise ka sa pag-handle ng 58 na jowa.",
+            "Sa 59, prime number na parang puso mo na mas nagiging prime sa 59 na jowa.",
+            "Sa 60, parang minutes sa oras na bawat minuto may kaibigan kang jowa.",
+            "Sa 61, prime number na parang puso mo na mas nagiging special sa 61 na jowa.",
+            "Sa 62, parang double 31 na mas doble ang araw sa bawat jowa.",
+            "Sa 63, parang square ng 7 at 9 na perfect ang geometry ng 63 na jowa mo.",
+            "Sa 64, parang square ng 8 na perfect ang geometry ng 64 na jowa mo.",
+            "Sa 65, parang retirement age na sa halip na pahinga, 65 na jowa ang kasama mo.",
+            "Sa 66, parang double 33 na mas doble ang edad ni Kristo sa 66 na jowa.",
+            "Sa 67, prime number na parang puso mo na mas nagiging divine sa 67 na jowa.",
+            "Sa 68, parang double 34 na mas doble ang basketball score sa 68 na jowa.",
+            "Sa 69, parang numero na mas nagiging intimate ang relasyon sa 69 na jowa.",
+            "Sa 70, parang age na mas nagiging vintage ang puso mo sa 70 na jowa.",
+            "Sa 71, prime number na parang puso mo na mas nagiging elegant sa 71 na jowa.",
+            "Sa 72, parang double 36 na mas doble ang square ng 6 sa 72 na jowa.",
+            "Sa 73, prime number na parang puso mo na mas nagiging lucky sa 73 na jowa.",
+            "Sa 74, parang double 37 na mas doble ang prime number sa 74 na jowa.",
+            "Sa 75, parang diamond anniversary na mas nagiging shiny ang puso mo sa 75 na jowa.",
+            "Sa 76, parang double 38 na mas doble ang wisdom sa 76 na jowa.",
+            "Sa 77, parang double 37 na mas doble ang prime number sa 77 na jowa.",
+            "Sa 78, parang double 39 na mas doble ang one more bago 40 sa 78 na jowa.",
+            "Sa 79, prime number na parang puso mo na mas nagiging golden sa 79 na jowa.",
+            "Sa 80, parang octogenarian na mas nagiging experienced sa 80 na jowa.",
+            "Sa 81, parang square ng 9 na perfect ang geometry ng 81 na jowa mo.",
+            "Sa 82, parang double 41 na mas doble ang answer sa lahat ng tanong sa 82 na jowa.",
+            "Sa 83, prime number na parang puso mo na mas nagiging powerful sa 83 na jowa.",
+            "Sa 84, parang double 42 na mas doble ang answer sa universe sa 84 na jowa.",
+            "Sa 85, parang age na mas nagaging classic ang puso mo sa 85 na jowa.",
+            "Sa 86, parang double 43 na mas doble ang mysterious sa 86 na jowa.",
+            "Sa 87, parang double 44 na mas doble ang saya sa 87 na jowa.",
+            "Sa 88, parang double 44 na mas doble ang infinity sa 88 na jowa.",
+            "Sa 89, prime number na parang puso mo na mas nagiging noble sa 89 na jowa.",
+            "Sa 90, parang right angle na mas nagiging perfect ang geometry ng 90 na jowa.",
+            "Sa 91, parang 7 x 13 na mas doble ang lucky numbers sa 91 na jowa.",
+            "Sa 92, parang double 46 na mas doble ang chromosomes sa 92 na jowa.",
+            "Sa 93, parang double 47 na mas doble ang loyalty sa 93 na jowa.",
+            "Sa 94, parang double 48 na mas doble ang hours sa araw sa 94 na jowa.",
+            "Sa 95, parang age na mas nagging timeless ang puso mo sa 95 na jowa.",
+            "Sa 96, parang double 48 na mas doble ang hours sa araw sa 96 na jowa.",
+            "Sa 97, prime number na parang puso mo na mas nagiging royal sa 97 na jowa.",
+            "Sa 98, parang double 49 na mas doble ang square ng 7 sa 98 na jowa.",
+            "Sa 99, parang double 49 na mas doble ang square ng 7 sa 99 na jowa.",
+            "Sa 100, parang century na mas nagiging legendary ang puso mo sa 100 na jowa."
+        ];
+        
+        // Add entries 14-100
+        for (let i = 14; i <= 100; i++) {
+            jowasData.push({
+                equation: `1 - ${i} = ${i-1}`,
+                concept: polygonNames[i-14],
+                description: descriptions[i-14],
+                image: `https://picsum.photos/seed/polygon${i}/80/80.jpg`
+            });
+        }
+        
+        // Pagination variables
+        let currentPage = 1;
+        const itemsPerPage = 10;
+        const totalPages = Math.ceil(jowasData.length / itemsPerPage);
+        
+        // Function to render table
+        function renderTable() {
+            const tableBody = document.getElementById('tableBody');
+            tableBody.innerHTML = '';
+            
+            const startIndex = (currentPage - 1) * itemsPerPage;
+            const endIndex = startIndex + itemsPerPage;
+            const currentData = jowasData.slice(startIndex, endIndex);
+            
+            currentData.forEach((item, index) => {
+                const row = document.createElement('tr');
+                const actualIndex = startIndex + index + 1;
+                
+                row.innerHTML = `
+                    <td>${actualIndex}</td>
+                    <td class="equation clickable" data-text="${item.equation}">${item.equation}</td>
+                    <td class="concept clickable" data-text="${item.concept}">${item.concept}</td>
+                    <td class="description clickable" data-text="${item.description}">${item.description}</td>
+                    <td>
+                        <div class="image-container">
+                            <img src="${item.image}" alt="${item.concept}">
+                        </div>
+                    </td>
+                `;
+                
+                tableBody.appendChild(row);
+            });
+            
+            // Add click event listeners to clickable elements
+            document.querySelectorAll('.clickable').forEach(element => {
+                element.addEventListener('click', function() {
+                    const text = this.getAttribute('data-text');
+                    speakText(text);
+                });
+            });
+        }
+        
+        // Function to render pagination
+        function renderPagination() {
+            const pagination = document.getElementById('pagination');
+            pagination.innerHTML = '';
+            
+            // Previous button
+            const prevBtn = document.createElement('button');
+            prevBtn.textContent = '←';
+            prevBtn.disabled = currentPage === 1;
+            prevBtn.addEventListener('click', () => {
+                if (currentPage > 1) {
+                    currentPage--;
+                    renderTable();
+                    renderPagination();
+                }
+            });
+            pagination.appendChild(prevBtn);
+            
+            // Page buttons
+            for (let i = 1; i <= totalPages; i++) {
+                // Show only 5 page buttons at a time
+                if (i === 1 || i === totalPages || (i >= currentPage - 2 && i <= currentPage + 2)) {
+                    const pageBtn = document.createElement('button');
+                    pageBtn.textContent = i;
+                    pageBtn.classList.toggle('active', i === currentPage);
+                    pageBtn.addEventListener('click', () => {
+                        currentPage = i;
+                        renderTable();
+                        renderPagination();
+                    });
+                    pagination.appendChild(pageBtn);
+                } else if (i === currentPage - 3 || i === currentPage + 3) {
+                    const dots = document.createElement('span');
+                    dots.textContent = '...';
+                    pagination.appendChild(dots);
+                }
+            }
+            
+            // Next button
+            const nextBtn = document.createElement('button');
+            nextBtn.textContent = '→';
+            nextBtn.disabled = currentPage === totalPages;
+            nextBtn.addEventListener('click', () => {
+                if (currentPage < totalPages) {
+                    currentPage++;
+                    renderTable();
+                    renderPagination();
+                }
+            });
+            pagination.appendChild(nextBtn);
+        }
+        
+        // Voice synthesis
+        let currentVoice = null;
+        let maleVoice = null;
+        let femaleVoice = null;
+        
+        // Load voices
+        function loadVoices() {
+            const voices = speechSynthesis.getVoices();
+            
+            // Try to find Filipino voices first
+            maleVoice = voices.find(voice => voice.name.includes('Filipino') && voice.name.includes('Male')) ||
+                       voices.find(voice => voice.lang.includes('fil') && voice.name.includes('Male')) ||
+                       voices.find(voice => voice.name.includes('male')) ||
+                       voices[0];
+                       
+            femaleVoice = voices.find(voice => voice.name.includes('Filipino') && voice.name.includes('Female')) ||
+                         voices.find(voice => voice.lang.includes('fil') && voice.name.includes('Female')) ||
+                         voices.find(voice => voice.name.includes('female')) ||
+                         voices[1];
+            
+            // Default to male voice
+            currentVoice = maleVoice;
+        }
+        
+        // Load voices when they're ready
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = loadVoices;
+        } else {
+            loadVoices();
+        }
+        
+        // Function to speak text
+        function speakText(text) {
+            if (speechSynthesis.speaking) {
+                speechSynthesis.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.voice = currentVoice;
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            speechSynthesis.speak(utterance);
+        }
+        
+        // Voice control buttons
+        document.getElementById('maleVoiceBtn').addEventListener('click', () => {
+            currentVoice = maleVoice;
+            speakText("Lalaking boses na ang ginagamit.");
+        });
+        
+        document.getElementById('femaleVoiceBtn').addEventListener('click', () => {
+            currentVoice = femaleVoice;
+            speakText("Babaeng boses na ang ginagamit.");
+        });
+        
+        // Initialize table and pagination
+        renderTable();
+        renderPagination();
+    </script>
+</body>
+</html>
